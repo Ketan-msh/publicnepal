@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Nepal Dental Hospital & Polyclinic — 24-Hour Care in Patan, Lalitpur</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Public Nepal Dental Hospital & Polyclinic in Patan, Lalitpur, Ward 14. Open 24 hours daily. Premier dentistry, emergency oral care, dental implants, orthodontics, and digital OPG X-ray by expert dentists.">
+  <meta name="keywords" content="Dental Hospital Nepal, 24 Hour Dentist Patan, Lalitpur Dental Clinic, Orthodontist Lalitpur, Dental Implants Nepal, Root Canal Treatment Patan, Emergency Dental Care Lalitpur, Public Nepal Dental">
+  <meta name="author" content="Public Nepal Dental Hospital & Polyclinic">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://publicnepaldental.com.np/">
+  <meta property="og:title" content="Public Nepal Dental Hospital & Polyclinic — 24-Hour Emergency Dental Care">
+  <meta property="og:description" content="Futuristic yet minimal, 24-hour dental hospital and polyclinic in Patan, Lalitpur, Nepal. Your smile, our priority.">
+  <meta property="og:image" content="assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+<body>
+
+  <!-- Custom Cursor Followers (LERP-based) -->
+  <div class="custom-cursor" id="custom-cursor">
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+  </div>
+
+  <!-- Morphing Floating CTA (Emergency Quick Connect) -->
+  <div class="floating-container" id="floating-container">
+    <a href="tel:+97715400000" class="floating-emergency-cta" id="floating-emergency-cta">
+      <span class="emergency-badge">24H</span>
+      <span class="emergency-text">Emergency Care</span>
+      <span class="emergency-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+          <path d="M19 10.5V20c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9.5H3.5c-.7 0-1-.8-.5-1.3l8-7.5c.3-.3.8-.3 1.1 0l8 7.5c.5.5.2 1.3-.5 1.3H19zm-7 1.5c-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3zm0 4.5c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5z"/>
+        </svg>
+      </span>
+    </a>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="#" class="logo-link" aria-label="Go to Home">
+        <img src="assets/logo.png" alt="Public Nepal Dental Hospital & Polyclinic Logo" class="logo-img">
+        <div class="logo-text">
+          <span class="brand-title">PUBLIC NEPAL</span>
+          <span class="brand-subtitle">DENTAL HOSPITAL & POLYCLINIC</span>
+        </div>
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#emergency" class="nav-link urgent-link">Emergency</a>
+        <a href="#doctors" class="nav-link">Doctors</a>
+        <a href="#facility" class="nav-link">Facility</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="btn btn-primary nav-btn" id="nav-book-btn">Book Appointment</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Website Content -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <!-- Cursor-reactive background blob -->
+      <div class="hero-bg-blob" id="hero-bg-blob"></div>
+      
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-24h-open">
+            <span class="pulse-dot"></span>
+            Open 24 Hours • Patan, Lalitpur
+          </div>
+          <h1 class="hero-title">
+            Redefining <br>
+            <span class="text-gradient">Modern Dental</span> <br>
+            Hospital Care.
+          </h1>
+          <p class="hero-lead">
+            Welcome to Nepal's futuristic dental healthcare hub. Located in Patan, Lalitpur, we provide top-tier clinical dentistry, orthodontics, implants, and trauma care, operating round-the-clock for emergencies.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-navy" id="hero-book-btn">
+              <span>Book Appointment</span>
+              <svg viewBox="0 0 24 24" width="20" height="20">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <a href="tel:+97715400000" class="btn btn-coral">
+              <span>Emergency? Call Now</span>
+              <svg viewBox="0 0 24 24" width="20" height="20">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Parallax Floating 3D-Like Tooth / Cross Motif Container -->
+          <div class="parallax-wrapper" id="parallax-wrapper">
+            <div class="parallax-element tooth-motif" data-depth="0.15">
+              <svg viewBox="0 0 100 100" fill="none" class="floating-svg-tooth">
+                <path d="M50 5C38 5 32 12 30 25C28 35 22 45 22 55C22 68 30 75 36 85C40 92 45 95 48 95C49.5 95 50 93.5 50 90C50 93.5 50.5 95 52 95C55 95 60 92 64 85C70 75 78 68 78 55C78 45 72 35 70 25C68 12 62 5 50 5Z" fill="url(#tooth-grad)" filter="url(#drop-shadow)"/>
+                <defs>
+                  <linearGradient id="tooth-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#7FAFCB" stop-opacity="0.9"/>
+                    <stop offset="100%" stop-color="#1C5D78" stop-opacity="0.95"/>
+                  </linearGradient>
+                  <filter id="drop-shadow" x="-10%" y="-10%" width="130%" height="130%">
+                    <feDropShadow dx="2" dy="8" stdDeviation="6" flood-color="#154A61" flood-opacity="0.25"/>
+                  </filter>
+                </defs>
+              </svg>
+            </div>
+            
+            <div class="parallax-element heart-line-motif" data-depth="0.08">
+              <!-- Heartbeat pulse ECG graphic (drawn on hover / load) -->
+              <svg viewBox="0 0 300 100" class="ecg-drawing-svg" id="hero-ecg-svg">
+                <path d="M 0 50 L 50 50 L 60 50 L 70 20 L 80 80 L 90 50 L 105 50 L 115 5 L 125 95 L 135 50 L 150 50 L 220 50 L 228 35 L 235 65 L 242 50 L 300 50" fill="none" stroke="#E8756A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="ecg-path"/>
+              </svg>
+            </div>
+
+            <!-- Foreground stylized cross floating node -->
+            <div class="parallax-element cross-motif" data-depth="0.22">
+              <svg viewBox="0 0 24 24" width="48" height="48" fill="#7FAFCB">
+                <path d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z"/>
+              </svg>
+            </div>
+            
+            <!-- Logo inside the hero visualization -->
+            <div class="parallax-element logo-motif" data-depth="0.04">
+              <div class="hero-logo-container">
+                <img src="assets/logo.png" alt="Hospital Logo Backdrop" class="hero-logo-backdrop">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom ECG/Heartbeat Section Divider (Hero -> About) -->
+      <div class="section-divider divider-ecg">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,120 L1440,120 L1440,60 L900,60 L890,60 L878,20 L866,95 L854,60 L820,60 L808,5 L796,110 L784,60 L750,60 L742,45 L734,75 L726,60 L0,60 Z" fill="#F7FAFC"/>
+          <path d="M0,60 L726,60 L734,75 L742,45 L750,60 L784,60 L796,110 L808,5 L820,60 L854,60 L866,95 L878,20 L890,60 L900,60 L1440,60" fill="none" stroke="#1C5D78" stroke-width="2"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About / Trust Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-subtitle">Why Choose Us</span>
+          <h2 class="section-title">Rooted in Patan, Dedicated to Excellence</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text scroll-reveal">
+            <h3>Nepal's 24-Hour Premium Dental Landmark</h3>
+            <p>
+              At <strong>Public Nepal Dental Hospital & Polyclinic</strong>, we believe dental treatment should be comfortable, technologically forward, and instantly accessible. Established in Ward 14, Patan, Lalitpur, we represent a modern dental facility dedicated to clinical expertise and patient-centric comfort.
+            </p>
+            <p>
+              Our round-the-clock availability means you are never left alone during a dental emergency. Whether it's an agonizing midnight toothache, an accidental facial injury, or a broken crown, our board-certified surgeons and specialists are ready to help you 24 hours a day, 365 days a year.
+            </p>
+            <div class="badge-accreditation">
+              <div class="badge-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="#1C5D78">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+              </div>
+              <div class="badge-desc">
+                <strong>Government Registered & Certified</strong><br>
+                Fully compliant with the dental standards and regulations of Nepal.
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats scroll-reveal">
+            <!-- Trust Grid Metrics -->
+            <div class="stat-card">
+              <div class="stat-num" data-val="15">0</div>
+              <div class="stat-label">Years of Smile Care</div>
+            </div>
+            <div class="stat-card urgent-stat">
+              <div class="stat-num">24/7</div>
+              <div class="stat-label">Emergency Operations</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" data-val="10">0</div>
+              <div class="stat-label">Thousand Happy Patients</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" data-val="12">0</div>
+              <div class="stat-label font-nepal">Accredited Experts</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Asymmetric Organic Wave Divider (About -> Services) -->
+      <div class="section-divider divider-wave">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,40 C120,90 280,110 480,80 C680,50 840,10 1040,30 C1240,50 1360,95 1440,110 L1440,120 L0,120 Z" fill="#1C5D78"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header inverted-header scroll-reveal">
+          <span class="section-subtitle white-text">What We Do</span>
+          <h2 class="section-title white-text">Innovative Dental Specializations</h2>
+          <div class="header-line white-line"></div>
+          <p class="section-lead white-text">
+            Explore our comprehensive range of services. From routine preventive checks to state-of-the-art dental implants, we apply precision and care to every procedure.
+          </p>
+        </div>
+
+        <!-- Asymmetric Grid Arrangement -->
+        <div class="services-grid">
+          
+          <!-- Card 1 -->
+          <div class="service-card scroll-reveal" data-service="general">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 2a5 5 0 0 0-5 5v3a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V7a5 5 0 0 0-5-5zm3 8H9V7a3 3 0 0 1 6 0v3zm-3 3c-4.42 0-8 2.24-8 5v2h16v-2c0-2.76-3.58-5-8-5zm-6 5c.42-.6 1.84-1.5 6-1.5s5.58.9 6 1.5H6z"/>
+                  </svg>
+                </div>
+                <h3>General Dentistry</h3>
+                <p>Routine checkups, high-grade scaling, and cavity fillings for long-term health.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>General Care</h3>
+                <p>Preventive maintenance forms the foundation of lifelong oral wellness. Our diagnostics include digital intraoral cameras, dental scaling, polished cleaning, and aesthetic composite fillings.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="General Dentistry">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card scroll-reveal" data-service="cosmetic">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                  </svg>
+                </div>
+                <h3>Cosmetic Dentistry</h3>
+                <p>Smile design, porcelain veneers, and correction systems for a perfect look.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Cosmetic Dentistry</h3>
+                <p>Improve your self-confidence with structural smile design. We offer custom veneers, gap closures, gum recontouring, and bonding systems customized to complement your face.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Cosmetic Dentistry">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card scroll-reveal large-card" data-service="ortho">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2zm16 14H5V5h14v14zM7 10h2v4H7zm8 0h2v4h-2zm-4-3h2v10h-2z"/>
+                  </svg>
+                </div>
+                <h3>Orthodontics / Braces</h3>
+                <p>Metal, ceramic, and advanced clear aligner systems for correct alignment.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Orthodontic Alignment</h3>
+                <p>We treat malocclusions and misaligned teeth. Options range from traditional stainless-steel brackets and high-aesthetic ceramic braces to transparent Invisalign/clear aligners for adults and teens.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Orthodontics">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-card scroll-reveal" data-service="pediatric">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 6a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-7.5 3c-1.38 0-2.5 1.12-2.5 2.5v3.83c0 .76.42 1.45 1.1 1.79L7.5 19.5v3c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V20h3v2.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-3l4.4-2.38c.68-.34 1.1-1.03 1.1-1.79v-3.83c0-1.38-1.12-2.5-2.5-2.5h-15z"/>
+                  </svg>
+                </div>
+                <h3>Pediatric Dentistry</h3>
+                <p>Gentle, child-friendly care, fluoride treatment, and sealants for young smiles.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Pediatric Care</h3>
+                <p>Designing early positive experiences for toddlers and kids. We specialize in baby teeth health, fluoride varnishing, space maintainers, and gentle root treatment in an anxiety-free environment.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Pediatric Dentistry">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="service-card scroll-reveal" data-service="implants">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                  </svg>
+                </div>
+                <h3>Dental Implants</h3>
+                <p>Titanium restorations replacing missing roots with natural-looking crowns.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Dental Implants</h3>
+                <p>Restore chewing efficiency and facial structure. We perform computer-guided implant surgeries utilizing top-grade titanium fixtures, paired with custom CAD/CAM zircon crowns.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Dental Implants">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="service-card scroll-reveal large-card" data-service="rct">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+                  </svg>
+                </div>
+                <h3>Root Canal Treatment (RCT)</h3>
+                <p>Pain-free micro-endodontics to salvage severely decayed or infected teeth.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Root Canal Therapy</h3>
+                <p>Relieve toothache instantly. We offer single-sitting, rotary-assisted root canal procedures with dental microscope guidance, followed by protective crown overlays.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Root Canal Treatment">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="service-card scroll-reveal" data-service="extraction">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2-9h8v9H8v-9zm7.5-5l-1-1h-5l-1 1H5v2h14V5z"/>
+                  </svg>
+                </div>
+                <h3>Extractions & Oral Surgery</h3>
+                <p>Safe removals and wisdom tooth impactions managed by expert surgeons.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Surgical Extractions</h3>
+                <p>Pain-free removal of broken, non-restorable, or impacted wisdom teeth. Done under local anesthesia or sedation, prioritizing fast recovery and post-op healing.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Extractions">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="service-card scroll-reveal" data-service="maxillo">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                  </svg>
+                </div>
+                <h3>Maxillofacial Care</h3>
+                <p>Treatment of jaw fractures, facial trauma, cysts, and structural deformities.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Maxillofacial Surgery</h3>
+                <p>Highly specialized surgical management of facial bones, jaw realignments, TMJ joint disorders, and dynamic reconstructed trauma procedures available 24 hours.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Maxillofacial Surgery">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="service-card scroll-reveal" data-service="whitening">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 22c5.52 0 10-4.48 10-10S17.52 2 12 2 2 6.48 2 12s4.48 10 10 10zm1-17.93c3.95.49 7 3.85 7 7.93 0 3.24-1.93 6.02-4.7 7.27l-.07-.07c-.1-.1-.2-.27-.2-.47V15c0-1.1-.9-2-2-2h-3v-2c0-.55-.45-1-1-1H7v-2h2c1.1 0 2-.9 2-2v-.41c0-.2-.1-.38-.2-.48l-.07-.07C9.7 4.54 11.23 4.12 12 4.07z"/>
+                  </svg>
+                </div>
+                <h3>Teeth Whitening</h3>
+                <p>In-office laser teeth whitening system for instant shade improvement.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Teeth Whitening</h3>
+                <p>Remove heavy smoking, tea, or coffee stains. Our advanced cold-light laser system delivers up to 8 shades lighter teeth in a single 45-minute appointment safely.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Teeth Whitening">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 10 -->
+          <div class="service-card scroll-reveal" data-service="prosthodontics">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 22c5.52 0 10-4.48 10-10S17.52 2 12 2 2 6.48 2 12s4.48 10 10 10zM7.5 12c.83 0 1.5-.67 1.5-1.5S8.33 9 7.5 9 6 9.67 6 10.5 6.67 12 7.5 12zm9 0c.83 0 1.5-.67 1.5-1.5S17.33 9 16.5 9 15 9.67 15 10.5c0 .83.67 1.5 1.5 1.5zm-9 4.5h7c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5h-7c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5z"/>
+                  </svg>
+                </div>
+                <h3>Prosthodontics</h3>
+                <p>Full/partial dentures, zirconia bridges, and custom porcelain crowns.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Prosthetics & Dentures</h3>
+                <p>Comprehensive restoration of missing chewing surfaces. We design lightweight flexible partials, full standard dentures, screw-retained hybrids, and bridges.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Prosthodontics">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 11 -->
+          <div class="service-card scroll-reveal" data-service="xray">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-4 6h-2v2h2v2h-2v2h-2v-2H9v-2h2V9H9V7h2V5h2v2h2v2z"/>
+                  </svg>
+                </div>
+                <h3>Digital X-Ray / OPG</h3>
+                <p>Full panoramic imaging (OPG) for micro-accurate bone diagnostics.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>Advanced Diagnostics</h3>
+                <p>Ultra-low radiation digital OPG (Orthopantomogram) and high-resolution intraoral radiographs. Essential for precise treatment planning and diagnosis of underlying issues.</p>
+                <button class="btn btn-navy-small book-this-service" data-srv="Digital OPG X-ray">Book Service</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 12 -->
+          <div class="service-card scroll-reveal urgent-service-card" data-service="emergency">
+            <div class="service-inner">
+              <div class="service-front">
+                <div class="service-icon">
+                  <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                  </svg>
+                </div>
+                <h3>24-Hour Emergency</h3>
+                <p>Immediate care for tooth trauma, fractures, or excruciating dental pain.</p>
+                <div class="service-flip-indicator">Tap to expand</div>
+              </div>
+              <div class="service-back">
+                <h3>24-Hour Triage</h3>
+                <p>Direct surgical access for bleeding, acute swelling, dislocated jaws, or sports facial injuries. Call our active hotline +977-1-5400000 anytime for immediate help.</p>
+                <button class="btn btn-coral-small go-to-emergency">Triage Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Hand-Drawn Brush / Scribble Transition (Services -> Emergency) -->
+      <div class="section-divider divider-scribble">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,0 Q180,60 360,40 T720,80 T1080,30 T1440,90 L1440,120 L0,120 Z" fill="#1C5D78"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Why 24-Hour / Emergency Care Section -->
+    <section class="emergency" id="emergency">
+      <div class="container emergency-flex">
+        <div class="emergency-content scroll-reveal">
+          <span class="emergency-badge-top">CRITICAL CARE</span>
+          <h2 class="emergency-title">Round-The-Clock Dental Support</h2>
+          <p class="emergency-desc">
+            We are one of the very few facilities in Lalitpur with dedicated dental surgeons present in-hospital 24 hours a day. Whether you experience a critical incident at 2 AM or on a public holiday, we are fully prepared to assist.
+          </p>
+          
+          <div class="emergency-actions-box">
+            <div class="emergency-phone-wrapper">
+              <span class="phone-subtitle">24-Hour Active Emergency Line</span>
+              <a href="tel:+97715400000" class="phone-link">+977-1-5400000</a>
+            </div>
+            <a href="tel:+9779800000000" class="mobile-emergency-btn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.57a1 1 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c-.01-.55-.46-1-1.01-1z"/>
+              </svg>
+              Cell: +977-9800000000
+            </a>
+          </div>
+        </div>
+
+        <div class="emergency-triage-guide scroll-reveal">
+          <h3>Emergency First-Aid Steps</h3>
+          <ul class="triage-list">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <strong>Knocked-Out Tooth:</strong> Keep the tooth moist. Avoid touching the root. Place it in a cup of milk or saliva and reach us within 60 minutes.
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <strong>Severe Toothache:</strong> Rinse with warm water. Gently floss around the tooth to clear trapped particles. Do NOT place aspirin on gums. Call us.
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <strong>Facial Fracture or Displaced Jaw:</strong> Apply a cold compress gently to control swelling. Restrict jaw movement and go immediately to our surgical unit.
+              </div>
+            </li>
+            <li>
+              <span class="step-num">04</span>
+              <div>
+                <strong>Lost Crown or Filling:</strong> Keep the area clean. Apply sugarless gum to cover the exposed tooth cavity or use temporary cement, then schedule immediate visit.
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Jagged Torn-Paper Cut Divider (Emergency -> Doctors) -->
+      <div class="section-divider divider-torn">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,80 L80,50 L160,95 L240,40 L320,85 L400,30 L480,90 L560,45 L640,95 L720,35 L800,80 L880,45 L960,90 L1040,30 L1120,75 L1200,40 L1280,95 L1360,50 L1440,80 L1440,120 L0,120 Z" fill="#F7FAFC"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Doctors / Team Section -->
+    <section class="doctors" id="doctors">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-subtitle">Our Specialists</span>
+          <h2 class="section-title">Meet Our Medical Directors & Consultants</h2>
+          <div class="header-line"></div>
+          <p class="section-lead">
+            Learn about our dental clinicians. Our clinical team comprises board-registered specialists spanning Orthodontics, Oral & Maxillofacial Surgery, and Prosthodontics.
+          </p>
+        </div>
+
+        <!-- Asymmetric Staggered Deck -->
+        <div class="doctors-slider-container scroll-reveal">
+          <div class="doctors-track">
+            
+            <!-- Doctor 1 -->
+            <div class="doctor-card">
+              <div class="doctor-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Aarav Shrestha" class="doctor-img">
+                <div class="doctor-specialty-badge">Orthodontics</div>
+              </div>
+              <div class="doctor-info">
+                <h3>Dr. Aarav Shrestha</h3>
+                <span class="doc-degree">BDS, MDS (Orthodontics & Dentofacial Orthopedics)</span>
+                <p>Specialist in clear aligners, aesthetic ceramic braces, and dental correction systems for teenagers and adults.</p>
+                <div class="doctor-card-footer">
+                  <span class="doc-reg">NMC Reg No: 8492</span>
+                  <button class="btn btn-navy-small book-this-doctor" data-doc="Dr. Aarav Shrestha">Book Appointment</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Doctor 2 -->
+            <div class="doctor-card card-offset-down">
+              <div class="doctor-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=600&q=80" alt="Dr. Susan Rijal" class="doctor-img">
+                <div class="doctor-specialty-badge">Maxillofacial Surgery</div>
+              </div>
+              <div class="doctor-info">
+                <h3>Dr. Susan Rijal</h3>
+                <span class="doc-degree">BDS, MDS (Oral & Maxillofacial Surgery)</span>
+                <p>Leads the 24-Hour Emergency Trauma Unit. Specializes in complex surgical wisdom extractions and facial reconstruction.</p>
+                <div class="doctor-card-footer">
+                  <span class="doc-reg">NMC Reg No: 7391</span>
+                  <button class="btn btn-navy-small book-this-doctor" data-doc="Dr. Susan Rijal">Book Appointment</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Doctor 3 -->
+            <div class="doctor-card">
+              <div class="doctor-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Pooja Joshi" class="doctor-img">
+                <div class="doctor-specialty-badge">Prosthodontics</div>
+              </div>
+              <div class="doctor-info">
+                <h3>Dr. Pooja Joshi</h3>
+                <span class="doc-degree">BDS, MDS (Prosthodontics)</span>
+                <p>Expert in implant restorations, veneers, full-mouth rehabilitation, cosmetic porcelain crowns, and flexible dentures.</p>
+                <div class="doctor-card-footer">
+                  <span class="doc-reg">NMC Reg No: 10452</span>
+                  <button class="btn btn-navy-small book-this-doctor" data-doc="Dr. Pooja Joshi">Book Appointment</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Doctor 4 -->
+            <div class="doctor-card card-offset-down">
+              <div class="doctor-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Dr. Nabin Thapa" class="doctor-img">
+                <div class="doctor-specialty-badge">Pediatric Care</div>
+              </div>
+              <div class="doctor-info">
+                <h3>Dr. Nabin Thapa</h3>
+                <span class="doc-degree">BDS (Pediatric Dentistry Specialist)</span>
+                <p>Dedicated child specialist focused on preventive oral hygiene, cavity treatments, and gentle dental training for youngsters.</p>
+                <div class="doctor-card-footer">
+                  <span class="doc-reg">NMC Reg No: 11029</span>
+                  <button class="btn btn-navy-small book-this-doctor" data-doc="Dr. Nabin Thapa">Book Appointment</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Organic Blob Sweep Divider (Doctors -> Facility) -->
+      <div class="section-divider divider-blob">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,0 Q360,90 720,30 T1440,90 L1440,120 L0,120 Z" fill="#1C5D78"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Facility & Technology Section -->
+    <section class="facility" id="facility">
+      <div class="container">
+        <div class="section-header inverted-header scroll-reveal">
+          <span class="section-subtitle white-text">Our Clinical Standards</span>
+          <h2 class="section-title white-text">Cutting-Edge Equipment & Sterilization</h2>
+          <div class="header-line white-line"></div>
+          <p class="section-lead white-text">
+            Take a look inside our modern facility. We implement class-B autoclave sterilization and operate modern German dental chair setups for patient comfort and safety.
+          </p>
+        </div>
+
+        <!-- Custom Scribble-Mask Crop Gallery -->
+        <div class="gallery-grid">
+          
+          <div class="gallery-item scroll-reveal mask-style-1">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Modern German Dental Operatory">
+              <div class="gallery-overlay">
+                <h4>German Dental Operatory</h4>
+                <p>Ergonomic chairs equipped with intraoral camera screening.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item scroll-reveal mask-style-2">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1579684389782-64d84b5e905d?auto=format&fit=crop&w=800&q=80" alt="Full Panoramic Digital OPG Suite">
+              <div class="gallery-overlay">
+                <h4>Digital OPG Imaging Suite</h4>
+                <p>Advanced diagnostic X-rays with low radiation output.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item scroll-reveal mask-style-3">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&q=80" alt="Hygiene & Sterilization Unit">
+              <div class="gallery-overlay">
+                <h4>Autoclave Sterilization Hub</h4>
+                <p>Class-B high pressure sterilization cycles for safety.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Floating Brush-Stroke Line Divider (Facility -> Testimonials) -->
+      <div class="section-divider divider-brush">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,80 Q240,110 480,50 T960,50 T1440,80 L1440,120 L0,120 Z" fill="#F7FAFC"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="reviews">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-subtitle">Patient Testimonials</span>
+          <h2 class="section-title">What Our Patients Say</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <!-- Swipeable/Auto-scrolling Carousel -->
+        <div class="carousel-container scroll-reveal">
+          <button class="carousel-btn btn-prev" aria-label="Previous review">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+          </button>
+          
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="testimonial-track">
+              
+              <!-- Card 1 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                  "I had a severe toothache at 1 AM and was in absolute panic. A friend recommended Public Nepal Dental. I was shocked to find an orthopedic surgeon available in Patan immediately. Painless RCT, friendly doctors, and clean facility. Highly recommended!"
+                </p>
+                <div class="patient-info">
+                  <div class="patient-details">
+                    <h4>Rupesh Shrestha</h4>
+                    <span>Jawalakhel, Lalitpur</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                  "Got my teeth whitening and clear aligners done from Dr. Aarav. Extremely satisfied with the modern treatment processes. The doctors explained each step clearly. The clinic setup feels futuristic compared to standard dental clinics."
+                </p>
+                <div class="patient-info">
+                  <div class="patient-details">
+                    <h4>Pooja Pradhan</h4>
+                    <span>Sanepa, Lalitpur</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                  "Perfect clinic for child dentistry. My 6-year-old daughter was terrified of dentist visits. Dr. Nabin engaged with her with such patience and fun that she got her cavity sealant done laughing. Best child dentistry experience in Kathmandu valley."
+                </p>
+                <div class="patient-info">
+                  <div class="patient-details">
+                    <h4>Dr. Samir Sharma</h4>
+                    <span>Bakhundole, Lalitpur</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                  "During standard clinic closure hours, this hospital stands tall. My grandmother needed urgent prosthodontic repairs. The team was responsive on WhatsApp, guided us, and finished custom denture fixing by the next day. Exceptional community support."
+                </p>
+                <div class="patient-info">
+                  <div class="patient-details">
+                    <h4>Saraswati Karki</h4>
+                    <span>Patan Durbar Square</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <button class="carousel-btn btn-next" aria-label="Next review">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots-container"></div>
+      </div>
+
+      <!-- Slope Divider Overlay (Testimonials -> Contact) -->
+      <div class="section-divider divider-slope">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,80 L1440,20 L1440,120 L0,120 Z" fill="#1C5D78"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info-panel scroll-reveal">
+          <span class="panel-subtitle">GET IN TOUCH</span>
+          <h2 class="panel-title">Your 24-Hour Dental Emergency Partner</h2>
+          <p class="panel-lead">
+            Find us in Patan, Lalitpur (Ward 14). Walk in anytime for emergencies or get in touch for custom bookings.
+          </p>
+
+          <div class="contact-details-list">
+            <div class="detail-item">
+              <div class="detail-icon">
+                <!-- Location icon -->
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+              </div>
+              <div class="detail-text">
+                <strong>Our Address</strong><br>
+                Patan, Lalitpur, Ward 14, Bagmati Province, Nepal
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <!-- Phone icon -->
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.24 1.01l-2.21 2.21z"/>
+                </svg>
+              </div>
+              <div class="detail-text">
+                <strong>24-Hour Hotline</strong><br>
+                +977-1-5400000 | Cell: +977-9800000000
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <!-- Clock icon -->
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm.01 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                </svg>
+              </div>
+              <div class="detail-text">
+                <strong>Opening Hours</strong><br>
+                Open 24 Hours, 7 Days a week (including public holidays)
+              </div>
+            </div>
+          </div>
+
+          <div class="social-whatsapp-box">
+            <a href="https://wa.me/9779800000000" target="_blank" rel="noopener" class="whatsapp-btn">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M12.03 2c-5.52 0-9.97 4.45-9.97 9.97 0 1.77.46 3.44 1.28 4.91L2 22l5.25-1.38c1.41.77 3.02 1.2 4.78 1.2 5.52 0 10-4.45 10-10S17.55 2 12.03 2zm6.75 14.28c-.28.78-1.42 1.45-1.96 1.54-.5.09-1.15.17-3.32-.73-2.77-1.15-4.53-3.99-4.67-4.18-.14-.19-1.14-1.52-1.14-2.9 0-1.38.72-2.06 1-2.35.28-.29.61-.36.81-.36.2 0 .4 0 .58.01.18.01.42-.07.66.5.24.58.83 2.03.9 2.17.07.14.12.31.02.51-.1.2-.15.31-.3.49-.15.18-.32.41-.46.55-.16.16-.33.33-.14.65.19.32.85 1.4 1.82 2.27.84.75 1.55 1 1.77 1.11.22.11.35.09.48-.06.13-.15.56-.65.71-.87.15-.22.3-.18.51-.1.21.08 1.34.63 1.58.75.24.12.4.18.46.28.06.1.06.58-.22 1.36z"/>
+              </svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-panel scroll-reveal">
+          <h3>Send Us a Message</h3>
+          <p>Have an inquiry? Fill in the form below and our customer care team will reply shortly.</p>
+          
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Full Name *</label>
+              <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+              <span class="validation-message" id="name-validation">Please enter your name.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-phone">Phone Number *</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="98XXXXXXXX" required>
+              <span class="validation-message" id="phone-validation">Please enter a valid Nepali mobile or landline number.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-service">Preferred Service</label>
+              <select id="contact-service" name="service">
+                <option value="" disabled selected>Select service</option>
+                <option value="General Dentistry">General Dentistry</option>
+                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                <option value="Orthodontics & Braces">Orthodontics & Braces</option>
+                <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Root Canal Treatment">Root Canal Treatment</option>
+                <option value="Other">Other Dental Care</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-msg">Message / Details</label>
+              <textarea id="contact-msg" name="message" rows="4" placeholder="Briefly describe your request..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-navy form-submit-btn" id="contact-submit-btn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+            </button>
+          </form>
+          
+          <!-- Success State -->
+          <div class="contact-success-msg" id="contact-success-msg">
+            <div class="success-icon">✓</div>
+            <h4>Message Sent Successfully!</h4>
+            <p>Thank you for reaching out. A representative from Public Nepal Dental will contact you shortly.</p>
+            <button class="btn btn-navy-small" id="contact-reset-btn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Embedded Google Map Container (Patan, Lalitpur, Ward 14) -->
+      <div class="google-map-section scroll-reveal">
+        <div class="map-label-overlay">
+          <strong>Public Nepal Dental Hospital & Polyclinic</strong><br>
+          Patan, Lalitpur, Nepal (Ward 14)<br>
+          <a href="https://maps.google.com" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <!-- Stylized Map Frame -->
+        <div class="map-frame">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14132.898863690623!2d85.31298516016147!3d27.67942738734005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19cd30000001%3A0x6b772c918ec33a9c!2sPatan%2C%20Lalitpur!5e0!3m2!1sen!2snp!4v1700000000000!5m2!1sen!2snp" 
+            width="100%" 
+            height="450" 
+            style="border:0; filter: grayscale(0.2) contrast(1.1) invert(0.05);" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Google Map location of Patan Lalitpur Ward 14"
+            id="embedded-map-iframe">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Appointment Booking Multi-step Modal -->
+  <div class="modal-backdrop" id="booking-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close booking modal">×</button>
+      
+      <!-- Progress Bar Indicator -->
+      <div class="modal-progress-bar">
+        <div class="progress-step step-active" data-step="1">1. Service</div>
+        <div class="progress-step" data-step="2">2. Date/Time</div>
+        <div class="progress-step" data-step="3">3. Patient Info</div>
+        <div class="progress-step" data-step="4">4. Done</div>
+      </div>
+      
+      <div class="modal-form-container">
+        
+        <!-- STEP 1: Select Service -->
+        <div class="modal-step-pane step-pane-active" id="modal-step-1">
+          <h3 class="pane-title">Choose Treatment Service</h3>
+          <p class="pane-desc">Select the category of dental treatment you require.</p>
+          
+          <div class="services-options-grid">
+            <div class="srv-opt-card" data-val="General Dentistry">
+              <span class="opt-bullet"></span>
+              <h4>General Checkup</h4>
+              <p>Scaling, cleanings, and diagnostic consults.</p>
+            </div>
+            <div class="srv-opt-card" data-val="Cosmetic Dentistry">
+              <span class="opt-bullet"></span>
+              <h4>Cosmetic Smile</h4>
+              <p>Veneers, teeth whitening, and bonding.</p>
+            </div>
+            <div class="srv-opt-card" data-val="Orthodontics">
+              <span class="opt-bullet"></span>
+              <h4>Orthodontics / Braces</h4>
+              <p>Clear aligners and metal brackets.</p>
+            </div>
+            <div class="srv-opt-card" data-val="Root Canal Treatment">
+              <span class="opt-bullet"></span>
+              <h4>Root Canal (RCT)</h4>
+              <p>Micro-endodontic relief of root pain.</p>
+            </div>
+            <div class="srv-opt-card" data-val="Dental Implants">
+              <span class="opt-bullet"></span>
+              <h4>Dental Implants</h4>
+              <p>Replacing roots with modern porcelain crowns.</p>
+            </div>
+            <div class="srv-opt-card" data-val="Emergency Care">
+              <span class="opt-bullet"></span>
+              <h4>Emergency Triage</h4>
+              <p>Severe toothaches, jaw displacements, trauma.</p>
+            </div>
+          </div>
+          
+          <div class="modal-actions">
+            <span></span>
+            <button class="btn btn-navy next-step-btn" disabled id="step-1-next">Select & Continue</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Pick Date & Time -->
+        <div class="modal-step-pane" id="modal-step-2">
+          <h3 class="pane-title">Select Date & Time</h3>
+          <p class="pane-desc">Available timeslots for bookings. In emergency cases, please call directly.</p>
+          
+          <div class="datetime-selectors">
+            <div class="datepicker-container">
+              <label for="book-date">Preferred Date *</label>
+              <input type="date" id="book-date" required>
+            </div>
+            
+            <div class="slots-container">
+              <label>Select Time Slot *</label>
+              <div class="time-slots-grid" id="time-slots-grid">
+                <button type="button" class="slot-btn" data-val="08:00 AM">08:00 AM</button>
+                <button type="button" class="slot-btn" data-val="10:00 AM">10:00 AM</button>
+                <button type="button" class="slot-btn" data-val="12:00 PM">12:00 PM</button>
+                <button type="button" class="slot-btn" data-val="02:00 PM">02:00 PM</button>
+                <button type="button" class="slot-btn" data-val="04:00 PM">04:00 PM</button>
+                <button type="button" class="slot-btn" data-val="06:00 PM">06:00 PM</button>
+                <button type="button" class="slot-btn" data-val="08:00 PM">08:00 PM (Night)</button>
+                <button type="button" class="slot-btn" data-val="10:00 PM">10:00 PM (Emergency)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button class="btn btn-outline prev-step-btn">Back</button>
+            <button class="btn btn-navy next-step-btn" disabled id="step-2-next">Select Slots & Continue</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Patient Info -->
+        <div class="modal-step-pane" id="modal-step-3">
+          <h3 class="pane-title">Patient Contact Details</h3>
+          <p class="pane-desc">We will send a confirmation code via SMS to this number.</p>
+          
+          <div class="patient-fields">
+            <div class="form-group">
+              <label for="book-name">Full Name *</label>
+              <input type="text" id="book-name" placeholder="John Doe" required>
+              <span class="validation-message" id="book-name-val">Patient name is required.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="book-phone">Mobile Number *</label>
+              <input type="tel" id="book-phone" placeholder="98XXXXXXXX" required>
+              <span class="validation-message" id="book-phone-val">Please enter a valid phone number.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="book-notes">Special Requests / Symptoms</label>
+              <textarea id="book-notes" rows="2" placeholder="Let our dentist know what's going on..."></textarea>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button class="btn btn-outline prev-step-btn">Back</button>
+            <button class="btn btn-navy next-step-btn" id="step-3-submit">Confirm Booking</button>
+          </div>
+        </div>
+
+        <!-- STEP 4: Success Confirmation -->
+        <div class="modal-step-pane confirmation-pane" id="modal-step-4">
+          <div class="success-animation">
+            <!-- Dynamic self-drawing checkmark -->
+            <svg class="checkmark-svg" viewBox="0 0 52 52">
+              <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+              <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+            </svg>
+          </div>
+          <h3 class="pane-title">Appointment Confirmed!</h3>
+          <p class="pane-desc">
+            Your appointment has been registered at our Patan Branch. A confirmation SMS summary has been dispatched.
+          </p>
+          
+          <div class="booking-summary-box">
+            <div class="summary-line">
+              <span>Treatment:</span>
+              <strong id="summary-treatment">-</strong>
+            </div>
+            <div class="summary-line">
+              <span>Branch:</span>
+              <strong>Patan, Lalitpur (Ward 14)</strong>
+            </div>
+            <div class="summary-line">
+              <span>Scheduled For:</span>
+              <strong id="summary-datetime">-</strong>
+            </div>
+            <div class="summary-line">
+              <span>Patient:</span>
+              <strong id="summary-patient">-</strong>
+            </div>
+          </div>
+          
+          <button class="btn btn-navy finish-btn" id="modal-finish-btn">Done</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo-link footer-logo-link">
+          <img src="assets/logo.png" alt="Public Nepal Dental Hospital Logo" class="footer-logo">
+          <div class="logo-text inverted-logo-text">
+            <span class="brand-title white-text">PUBLIC NEPAL</span>
+            <span class="brand-subtitle sky-text">DENTAL HOSPITAL & POLYCLINIC</span>
+          </div>
+        </a>
+        <p class="brand-bio">
+          Providing world-class modern dental healthcare and trauma triage for the Lalitpur community. Open 24 hours daily, including holidays.
+        </p>
+        <div class="hours-badge">
+          <span class="badge-dot-green"></span> Open 24h/7 Days
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Our Specialists</a></li>
+          <li><a href="#facility">Clinic Gallery</a></li>
+          <li><a href="#contact">Contact Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact & Urgent Care</h4>
+        <p><strong>Patan Clinic Address:</strong><br> Lalitpur District, Ward 14, Bagmati, Nepal</p>
+        <p><strong>Active Lines:</strong><br> Landline: +977-1-5400000<br> Emergency Cell: +977-9800000000</p>
+        <a href="tel:+97715400000" class="footer-emergency-badge">
+          <span class="coral-dot"></span> EMERGENCY CALL NOW
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 Public Nepal Dental Hospital & Polyclinic. All rights reserved.</p>
+        <div class="footer-social-icons">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M9 8H7v3h2v9h4v-9h3l.5-3H13V6c0-.5.5-1 1-1h2V2h-3C9.5 2 9 3.5 9 6v2z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.67 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.15-3.23 1.67-4.77 4.92-4.92 1.27-.06 1.65-.07 4.85-.07m0-2C8.74 0 8.33.01 7.05.07 2.69.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c4.36-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.36-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm6.41-11.84a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter / X">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
